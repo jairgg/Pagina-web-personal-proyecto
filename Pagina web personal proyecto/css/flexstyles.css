@@ -1,0 +1,310 @@
+:root {
+    --azuloscuro: #0C356A;
+    --azul: #279EFF;
+    --mint: #419197;
+    --claro: #78D6C6;
+    --negro: black;
+    --blanco: white;
+    --verde: #79AC78;
+}
+/**/
+html {
+    box-sizing: border-box;
+    font-family: 'Times New Roman';
+  }
+  *, *:before, *:after {
+    box-sizing: inherit;
+  }
+  
+  html {
+    font-size: 62.5%;
+  }
+  
+  h1,h2,h3 {
+    text-align: center;
+  }
+  
+  .head-1{
+    color:white;
+    font-size: 3.5rem;
+    
+  }
+  
+  .head-2 {
+    padding: 3rem 0 1.5rem 0;
+    color:black;
+    font-size: 2.75rem;
+  }
+
+  .nombre-1{
+    font-family: 'Times New Roman';
+    font-size: 3.5rem;
+    color: var(--azuloscuro);
+  }
+
+  .nombre-1 span{
+    font-size: 1.75rem;
+    color: var(--mint);
+  }
+
+  .flexfoto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .header{
+    background-color:white;
+    width: 107.5rem;
+    margin: 3rem auto 0 auto;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: baseline;
+    padding-top: 3rem;
+  }
+  
+  .contenedor{
+    background-color:var(--azuloscuro);
+    width: 120rem;
+    margin: 0 auto;
+    height: auto;
+    padding-bottom: 3rem;
+  }
+
+  fieldset {
+    margin: 0 auto;
+    background-color:var(--claro);
+    width: 80rem;
+    border: none; 
+    padding: 0 3.5rem;
+    padding-bottom: 3rem;   
+  }
+  
+  legend {
+    font-size: 1.75rem;
+    background-color:var(--azul);
+    padding: 0.5rem 1.75rem;
+    text-align: right;
+    text-transform: uppercase;
+    color:black;
+    font-weight: 600;
+  }
+
+  .input-data {
+    width: 100%;
+    height: 2.5rem;
+    font-size: 1.75rem;
+  }
+  
+  .datos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  
+  label {
+    display: inline-block;
+    color:aquamarine;
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .contenedor-boton {
+    width: 80rem;
+    margin: 3rem auto;
+    text-align: right;
+  }
+  
+  .boton{
+    background-color:var(--mint);
+    color:black;
+    text-transform: uppercase;
+    padding: 1.5rem 2rem;
+    border-radius: 1.5rem;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: 600;   
+  }
+  
+  .boton:hover {
+    cursor: pointer;
+    background-color:#279EFF;
+    color:var(--azuloscuro);
+  }
+
+/*Inicio flexbox y grid*/
+/* Estilos generales */
+.cuadro {
+  width: 120px;
+  height: 120px;
+  margin: 10px;
+  border-radius: 10%;
+  background-color: #b0b0b0; /* Color de fondo para resaltar el cuadro */
+  border: 2px solid var(--negro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: large;
+}
+.cuadro-1 {
+  width: 200px;
+  height: 120px;
+  margin: 10px;
+  border-radius: 10%;
+  background-color: #e74c3c; /* Color de fondo para resaltar el cuadro */
+  border: 2px solid var(--negro);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  font-size: large;
+}
+.cuadro-2 {
+  width: 120px;
+  height: 120px;
+  margin: 10px;
+  border-radius: 10%;
+  background-color: #b0b0b0; /* Color de fondo para resaltar el cuadro */
+  border: 2px solid var(--negro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: large;
+}
+
+html {
+  box-sizing: border-box;
+  font-family: 'Times New Roman';
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+/* Estilos de Flexbox */
+
+.contenedor-flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.centrar-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ordenar-flex {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.alinear-final {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.espaciado-flex {
+  display: flex;
+  justify-content: space-around;
+}
+
+.columna-flex {
+  display: flex;
+  flex-direction: column;
+}
+
+.rejilla-flex {
+  display: flex;
+  align-items: stretch;
+}
+
+.nuevo-efecto-8 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.nuevo-efecto-9 {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px; /* Espaciado uniforme entre elementos */
+}
+
+.nuevo-efecto-10 {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  margin: 20px; /* Mayor margen entre elementos */
+}
+
+/* Estilos de Grid */
+
+.contenedor-grid {
+  display: grid;
+  justify-items:end;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+}
+
+.columna-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.celdas-variable-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+}
+
+.alinear-contenido-grid {
+  display: grid;
+  justify-items: center;
+}
+
+.celdas-minimo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+}
+
+.celdas-fijo-grid {
+  display: grid;
+  justify-items:end;
+}
+
+.alinear-filas-grid {
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 20px;
+}
+
+.margen-interno-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.rejilla-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Cambiado a 4 columnas con fracciones */
+  grid-gap: 15px; /* Ajustado el espacio entre celdas */
+}
+
+
+.espaciado-uniforme-grid {
+  display: grid;
+  justify-items:end;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-gap: 20px;
+}
+/*Fin Efectos fexbox y grid*/
+
+
+

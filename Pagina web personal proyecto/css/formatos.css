@@ -1,0 +1,203 @@
+:root{
+    --azuloscuro: #0C356A;
+    --azul: #279EFF;
+    --mint: #419197;
+    --claro: #78D6C6;
+    --negro: black;
+    --blanco: white;
+    --navy: #213555;
+
+  }
+/* apply a natural box layout model to all elements, but allowing components to change */
+html {
+    box-sizing: border-box;
+  }
+  *, *:before, *:after {
+    box-sizing: inherit;
+  }
+
+  html{
+    font-size: 62.5%
+  }
+  h1,h2,h3{
+    text-align: center;
+  }
+
+  .nombre-1{
+    font-family: 'Times New Roman';
+    font-size: 3.5rem;
+    color:var(--azuloscuro);
+  }
+
+  .nombre-1 span{
+    font-size: 1.75rem;
+    color: var(--mint);
+  }
+
+  .header{
+    background-color:var(--azul);
+    width: 107.90rem;
+    margin: 3rem auto 0 auto;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: baseline;
+    padding-top: 3rem;
+    border-top: 5px solid #0C356A;
+    border-right: 5px solid #0C356A;
+    border-left: 5px solid #0C356A;
+  }
+
+  .head-1{
+    color:black;
+    font-size: 3.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .cssfoto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+  }
+
+  .head-2 {
+    padding: 3rem 0 1.5rem 0;
+    color:black;
+    font-size: 2.75rem;
+  }
+
+  .formato-body{
+    margin: 0 10%;
+    height: 15rem;
+    margin-bottom: 10rem;
+    display: grid;
+    border-top: 5px solid #0C356A;
+    border-right: 5px solid #0C356A;
+    border-left: 5px solid #0C356A;
+    border-bottom: 5px solid #0C356A;
+  }
+
+  .formato-body2{
+    margin: 0 10%;
+    height: 20rem;
+    margin-bottom: 10rem;
+    display: grid;
+    border-top: 5px solid #0C356A;
+    border-right: 5px solid #0C356A;
+    border-left: 5px solid #0C356A;
+    border-bottom: 5px solid #0C356A;
+  }
+
+  .formato-body3{
+    margin: 0 10%;
+    height: 20rem;
+    margin-bottom: 10rem;
+    display: grid;
+    border-top: 5px solid #0C356A;
+    border-right: 5px solid #0C356A;
+    border-left: 5px solid #0C356A;
+    border-bottom: 5px solid #0C356A;
+  }
+
+    .stylereloj{
+    color:black;
+    font-size: 63.5%;
+    padding-bottom: 3rem;
+    }
+
+    .head-clock {
+        padding: 3rem 0 1.5rem 0;
+        color:black;
+        font-size: 2rem;
+        text-align: center;
+      }
+
+    .formato-body4{
+    margin: 0 10%;
+    height: 35rem;
+    margin-bottom: 10rem;
+    display: grid;
+    border-top: 5px solid #0C356A;
+    border-right: 5px solid #0C356A;
+    border-left: 5px solid #0C356A;
+    border-bottom: 5px solid #0C356A;
+    }
+      
+    .caja {
+        display: flex;
+        width: 200px;
+        height: 200px;
+        background-color: var(--navy);
+        margin: 20px;
+        margin-left: 435px;
+    }
+
+    .formato-body5{
+        margin: 0 10%;
+        height: 25rem;
+        margin-bottom: 10rem;
+        display: grid;
+        border-top: 5px solid #0C356A;
+        border-right: 5px solid #0C356A;
+        border-left: 5px solid #0C356A;
+        border-bottom: 5px solid #0C356A;
+    }
+
+    .formato-body6{
+        margin: 0 10%;
+        height: 25rem;
+        margin-bottom: 10rem;
+        display: grid;
+        border-top: 5px solid #0C356A;
+        border-right: 5px solid #0C356A;
+        border-left: 5px solid #0C356A;
+        border-bottom: 5px solid #0C356A;
+    }
+
+    .formato-body7{
+        margin: 0 10%;
+        height: 25rem;
+        margin-bottom: 10rem;
+        display: grid;
+        border-top: 5px solid #0C356A;
+        border-right: 5px solid #0C356A;
+        border-left: 5px solid #0C356A;
+        border-bottom: 5px solid #0C356A;
+    }
+
+    .formato-body8{
+        margin: 0 10%;
+        height: 35rem;
+        margin-bottom: 10rem;
+        display: grid;
+        border-top: 5px solid #0C356A;
+        border-right: 5px solid #0C356A;
+        border-left: 5px solid #0C356A;
+        border-bottom: 5px solid #0C356A;
+    }
+
+    .formato-body9{
+        margin: 0 10%;
+        height: 70rem;
+        margin-bottom: 10rem;
+        display: grid;
+        border-top: 5px solid #0C356A;
+        border-right: 5px solid #0C356A;
+        border-left: 5px solid #0C356A;
+        border-bottom: 5px solid #0C356A;
+        background-color: cadetblue;
+    }
+
+    .formato-body10{
+        margin: 0 10%;
+        height: 70rem;
+        margin-bottom: 10rem;
+        display: grid;
+        border-top: 5px solid #0C356A;
+        border-right: 5px solid #0C356A;
+        border-left: 5px solid #0C356A;
+        border-bottom: 5px solid #0C356A;
+    }
+
+    

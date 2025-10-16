@@ -1,0 +1,85 @@
+:root{
+    --azuloscuro: #0C356A;
+    --azul: #279EFF;
+    --mint: #419197;
+    --claro: #78D6C6;
+    --negro: black;
+    --blanco: white;
+
+  }
+  
+html {
+    box-sizing: border-box;
+  }
+  *, *:before, *:after {
+    box-sizing: inherit;
+  }
+
+  html{
+    font-size: 62.5%
+  }
+  h1,h2,h3{
+    text-align: center;
+  }
+
+  .nombre-1{
+    font-family: 'Times New Roman';
+    font-size: 3.5rem;
+    color: var(--azuloscuro);
+  }
+
+  .nombre-1 span{
+    font-size: 1.75rem;
+    color: var(--mint);
+  }
+
+  .header{
+    background-color:var(--azuloscuro);
+    width: 107.5rem;
+    margin: 3rem auto 0 auto;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: baseline;
+    padding-top: 3rem;
+  }
+
+  .head-1{
+    color:black;
+    font-size: 3.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .contacto-body{
+    margin: 0 10%;
+    height: 73rem;
+    margin-bottom: 10rem;
+    display: grid;
+    border-top: 5px solid #0C356A;
+    border-right: 5px solid #0C356A;
+    border-left: 5px solid #0C356A;
+    border-bottom: 5px solid #0C356A;
+  }
+
+
+  .head-2 {
+    color: #7B66FF;
+    font-size: 2.75rem;
+    margin-top: auto;
+    margin-top: auto;
+  }
+
+fieldset {
+  margin: 0 auto;
+  background-color: #96EFFF;
+  width: 65rem;
+  border: none; 
+  padding: 0 3.5rem;
+  padding-bottom: 3rem;   
+}
+
+.mapa{
+  width: 65rem;
+  margin: auto;
+  opacity: 0.9;
+}
